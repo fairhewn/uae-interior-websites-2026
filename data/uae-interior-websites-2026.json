@@ -1,0 +1,199 @@
+{
+ "title": "The state of UAE interior and fit-out websites, 2026",
+ "swept": "26 October - 16 November 2026 (Google Maps)",
+ "read": "2026-11-30",
+ "firms": 5499,
+ "listing": {
+  "site": {
+   "n": 3316,
+   "pct": 60.3
+  },
+  "none": {
+   "n": 1957,
+   "pct": 35.6
+  },
+  "social": {
+   "n": 210,
+   "pct": 3.8
+  },
+  "google_site": {
+   "n": 16,
+   "pct": 0.3
+  }
+ },
+ "websites": {
+  "unique": 3169,
+  "read": 3169,
+  "reachable": 2612,
+  "broken": 557,
+  "broken_pct": 17.6,
+  "broken_kinds": {
+   "unreachable": 397,
+   "status": 93,
+   "refused": 64,
+   "not-html": 2,
+   "invalid": 1
+  }
+ },
+ "on_site": {
+  "https": {
+   "n": 2431,
+   "of": 2612,
+   "pct": 93.1
+  },
+  "http_forwards": {
+   "n": 2260,
+   "of": 2431,
+   "pct": 93.0
+  },
+  "arabic_any": {
+   "n": 344,
+   "of": 2612,
+   "pct": 13.2
+  },
+  "arabic_page": {
+   "n": 102,
+   "of": 2612,
+   "pct": 3.9
+  },
+  "whatsapp": {
+   "n": 1082,
+   "of": 2612,
+   "pct": 41.4
+  },
+  "phone_link": {
+   "n": 1453,
+   "of": 2612,
+   "pct": 55.6
+  },
+  "maps_link": {
+   "n": 477,
+   "of": 2612,
+   "pct": 18.3
+  },
+  "business_schema": {
+   "n": 1268,
+   "of": 2612,
+   "pct": 48.5
+  },
+  "viewport": {
+   "n": 2520,
+   "of": 2612,
+   "pct": 96.5
+  },
+  "ai_readable": {
+   "n": 1992,
+   "of": 2612,
+   "pct": 76.3
+  },
+  "ai_partly": {
+   "n": 274,
+   "of": 2612,
+   "pct": 10.5
+  },
+  "ai_unreadable": {
+   "n": 265,
+   "of": 2612,
+   "pct": 10.1
+  },
+  "ai_blocked": {
+   "n": 81,
+   "of": 2612,
+   "pct": 3.1
+  },
+  "oai_blocked": {
+   "n": 31,
+   "of": 2612,
+   "pct": 1.2
+  },
+  "noindex": {
+   "n": 60,
+   "of": 2612,
+   "pct": 2.3
+  },
+  "all_11": {
+   "n": 8,
+   "of": 2612,
+   "pct": 0.3
+  },
+  "score_median": 7.0,
+  "whatsapp_and_arabic": {
+   "n": 169,
+   "of": 2612,
+   "pct": 6.5
+  }
+ },
+ "reviews": {
+  "median": 3,
+  "under_10": {
+   "n": 3879,
+   "pct": 70.5
+  },
+  "zero": {
+   "n": 1239,
+   "pct": 22.5
+  },
+  "over_100": {
+   "n": 113,
+   "pct": 2.1
+  }
+ },
+ "emirates": {
+  "dubai": {
+   "firms": 3230,
+   "site_pct": 71.2,
+   "sites_read": 1873,
+   "arabic_pct": 10.9,
+   "whatsapp_pct": 42.3,
+   "https_pct": 93.7
+  },
+  "abu_dhabi": {
+   "firms": 1166,
+   "site_pct": 46.4,
+   "sites_read": 420,
+   "arabic_pct": 21.0,
+   "whatsapp_pct": 38.8,
+   "https_pct": 92.1
+  },
+  "sharjah": {
+   "firms": 447,
+   "site_pct": 44.3,
+   "sites_read": 148,
+   "arabic_pct": 19.6,
+   "whatsapp_pct": 39.9,
+   "https_pct": 90.5
+  },
+  "ajman": {
+   "firms": 340,
+   "site_pct": 49.4,
+   "sites_read": 128,
+   "arabic_pct": 14.8,
+   "whatsapp_pct": 41.4,
+   "https_pct": 92.2
+  },
+  "rak": {
+   "firms": 159,
+   "site_pct": 32.1,
+   "sites_read": 39,
+   "arabic_pct": 23.1,
+   "whatsapp_pct": 46.2,
+   "https_pct": 94.9
+  },
+  "fujairah": {
+   "firms": 81,
+   "site_pct": 24.7,
+   "sites_read": 13,
+   "arabic_pct": 23.1,
+   "whatsapp_pct": 30.8,
+   "https_pct": 100.0
+  },
+  "uaq": {
+   "firms": 76,
+   "site_pct": 48.7,
+   "sites_read": 30,
+   "arabic_pct": 6.7,
+   "whatsapp_pct": 33.3,
+   "https_pct": 86.7
+  }
+ }
+}

@@ -1,0 +1,27 @@
+section,key,measure,n,of,pct
+listing,site,Lists a website of its own,3316,5499,60.3
+listing,none,Lists no website,1957,5499,35.6
+listing,social,Lists a social link as its website,210,5499,3.8
+listing,google_site,Lists a Google-made site,16,5499,0.3
+websites,reachable,Website opens,2612,3169,82.4
+websites,broken,"Website didn't open, or turned the reader away",557,3169,17.6
+on_site,https,Secure (HTTPS),2431,2612,93.1
+on_site,http_forwards,Plain http forwards to https,2260,2431,93.0
+on_site,arabic_any,Arabic on the page or one link away,344,2612,13.2
+on_site,arabic_page,Arabic on the home page itself,102,2612,3.9
+on_site,whatsapp,A WhatsApp link in the HTML,1082,2612,41.4
+on_site,phone_link,A tel: link,1453,2612,55.6
+on_site,maps_link,A link to Google Maps,477,2612,18.3
+on_site,business_schema,The business described in structured data,1268,2612,48.5
+on_site,viewport,Set up for phones (viewport),2520,2612,96.5
+on_site,ai_readable,Readable by ChatGPT (250+ words without JavaScript),1992,2612,76.3
+on_site,ai_partly,Partly readable (80-249 words),274,2612,10.5
+on_site,ai_unreadable,Almost empty to AI crawlers (under 80 words),265,2612,10.1
+on_site,ai_blocked,Closed to AI search (robots.txt or noindex),81,2612,3.1
+on_site,oai_blocked,robots.txt blocks OAI-SearchBot,31,2612,1.2
+on_site,noindex,noindex,60,2612,2.3
+on_site,all_11,Passes all 11 checks,8,2612,0.3
+on_site,whatsapp_and_arabic,WhatsApp and Arabic both,169,2612,6.5
+reviews,zero,No Google reviews,1239,5499,22.5
+reviews,under_10,Fewer than 10 Google reviews,3879,5499,70.5
+reviews,over_100,100 Google reviews or more,113,5499,2.1

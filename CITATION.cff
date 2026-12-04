@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below, with a link to the study."
+type: dataset
+title: "The state of UAE interior firm websites, 2026"
+abstract: "5,499 interior design, fit-out and joinery firms on Google Maps in the United Arab Emirates, and 3,169 of their websites read on 30 November 2026 without JavaScript: websites, Arabic, WhatsApp, HTTPS, structured data, readability by AI crawlers, and Google reviews. Totals only."
+authors:
+  - name: "Fairhewn Web Design"
+    website: "https://fairhewn.com/"
+    city: "Dubai"
+    country: "AE"
+date-released: "2026-11-30"
+url: "https://fairhewn.com/research/uae-interior-websites-2026/"
+repository: "https://github.com/fairhewn/uae-interior-websites-2026"
+license: "CC-BY-4.0"
+keywords:
+  - "UAE"
+  - "Dubai"
+  - "interior design"
+  - "fit-out"
+  - "websites"
+  - "AI search"
+  - "generative engine optimization"
+  - "Arabic"
+  - "WhatsApp"
