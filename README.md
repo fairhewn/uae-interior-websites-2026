@@ -46,7 +46,11 @@ GitHub's *Cite this repository* button gives the same in APA and BibTeX (from [`
 
 ## Licence
 
-The data is licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**: use it for anything, including commercially, with credit and a link to the study.
+The data is licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**: use it for anything, including commercially, with credit and a link to the study. The full licence text is in [`LICENSE`](LICENSE).
+
+The data (`data/`) and this README are © 2026 Fairhewn Web Design (https://fairhewn.com). The credit we ask for:
+
+> Fairhewn, "The state of UAE interior firm websites, 2026". https://fairhewn.com/research/uae-interior-websites-2026/
 
 ## Who made this
 
